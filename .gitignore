@@ -34,6 +34,11 @@ crashlytics-build.properties
 # Bindings generated from whichever Tarinoi project this checkout is pointed at.
 # Regenerate with Tools > Tarinoi > Regenerate Bindings after syncing.
 /Assets/Tarinoi/Generated/
+# The core functions scaffold codegen writes beside them derives from those
+# generated classes, so it is just as project-specific. In your own game,
+# this file is exactly what you commit.
+/Assets/Tarinoi/TarinoiCoreFunctions.cs
+/Assets/Tarinoi/TarinoiCoreFunctions.cs.meta
 
 # Exported content snapshot — specific to whichever Tarinoi project this
 # checkout syncs from. Re-export with Tools > Tarinoi > Snapshot for Export.
