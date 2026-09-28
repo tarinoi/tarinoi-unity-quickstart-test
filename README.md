@@ -10,12 +10,21 @@ Tarinoi to a project you already have, install the package directly and follow i
 
 Requires **Unity 6000.0** or newer.
 
-> **Status: early development.** The package is still being built out and there is no
-> tagged release yet.
+> **Status: early development.** Version 0.2.0, matching the package. The API is not yet
+> stable and will change before 1.0.
 
 ## Running it
 
-1. Clone this repository and open it in Unity 6.
+1. Clone the package **next to** this repository, so the two folders are siblings, and open
+   this project in Unity 6:
+
+   ```
+   git clone https://github.com/tarinoi/tarinoi-unity-plugin.git
+   git clone https://github.com/tarinoi/tarinoi-unity-quickstart-test.git
+   ```
+
+   The project finds the package there (`file:../../tarinoi-unity-plugin` in
+   `Packages/manifest.json`). Check out the same tag in both, e.g. `v0.2.0`.
 2. **Project Settings → Tarinoi** — paste your project's documents endpoint into
    **API path**, then click **Set…** next to API token and paste a read token from your
    Tarinoi project's Integrations page.
