@@ -10,7 +10,7 @@ Tarinoi to a project you already have, install the package directly and follow i
 
 Requires **Unity 6000.0** or newer.
 
-> **Status: early development.** Version 0.2.0, matching the package. The API is not yet
+> **Status: early development.** Version 0.3.0, matching the package. The API is not yet
 > stable and will change before 1.0.
 
 ## Running it
@@ -24,7 +24,7 @@ Requires **Unity 6000.0** or newer.
    ```
 
    The project finds the package there (`file:../../tarinoi-unity-plugin` in
-   `Packages/manifest.json`). Check out the same tag in both, e.g. `v0.2.0`.
+   `Packages/manifest.json`). Check out the same tag in both, e.g. `v0.3.0`.
 2. **Project Settings → Tarinoi** — paste your project's documents endpoint into
    **API path**, then click **Set…** next to API token and paste a read token from your
    Tarinoi project's Integrations page.
