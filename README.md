@@ -8,7 +8,8 @@ Clone it, point it at your Tarinoi project, and press Play. If you would rather 
 Tarinoi to a project you already have, install the package directly and follow its
 [Unity plugin guide](https://tarinoi.app/docs/plugins/unity.html).
 
-Requires **Unity 6000.0** or newer.
+Requires **Unity 6.7 (6000.7)** or newer. The package itself supports Unity 6000.0 and newer;
+this project is kept on the latest LTS.
 
 > **Status: early development.** Version 0.3.0, matching the package. The API is not yet
 > stable and will change before 1.0.
@@ -16,7 +17,7 @@ Requires **Unity 6000.0** or newer.
 ## Running it
 
 1. Clone the package **next to** this repository, so the two folders are siblings, and open
-   this project in Unity 6:
+   this project in Unity 6.7 or newer:
 
    ```
    git clone https://github.com/tarinoi/tarinoi-unity-plugin.git
